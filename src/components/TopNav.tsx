@@ -1,7 +1,6 @@
-import { View, Text, TouchableOpacity } from "react-native";
+import { View, Text } from "react-native";
 import { Image } from "react-native";
 import { StyleSheet } from "react-native";
-import React from "react";
 
 const TopNav = () => {
   return (
@@ -20,7 +19,7 @@ const styles = StyleSheet.create({
     topNav: {
         marginTop: 70,
         width: 390,
-        height: 104,
+        height: 20,
         flexDirection: "row",
         borderStyle: "solid",
         borderBottomWidth: 1,

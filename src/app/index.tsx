@@ -1,6 +1,7 @@
 import HelpImage from "@/components/HelpImage";
 import { ThemedView } from "@/components/themed-view";
 import TopNav from "@/components/TopNav";
+import GeneralData from "@/components/GeneralData";
 import { ScrollView, StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
@@ -11,6 +12,7 @@ export default function HomeScreen() {
         
         <TopNav></TopNav>
         <HelpImage></HelpImage>
+        <GeneralData></GeneralData>
       </SafeAreaView>
     </ThemedView>
   );
