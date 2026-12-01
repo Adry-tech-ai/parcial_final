@@ -4,6 +4,7 @@ import TopNav from "@/components/TopNav";
 import GeneralData from "@/components/GeneralData";
 import { ScrollView, StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import SocialLink from "@/components/SocialLink";
 
 export default function HomeScreen() {
   return (
@@ -13,6 +14,7 @@ export default function HomeScreen() {
         <TopNav></TopNav>
         <HelpImage></HelpImage>
         <GeneralData></GeneralData>
+        <SocialLink></SocialLink>
       </SafeAreaView>
     </ThemedView>
   );

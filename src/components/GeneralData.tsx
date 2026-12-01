@@ -2,7 +2,7 @@ import { View, Text } from "react-native";
 import { Image } from "react-native";
 import { StyleSheet } from "react-native";
 
-const TopNav = () => {
+const GeneralData = () => {
   return (
     <View style={styles.container}>
       <View style={styles.reg}>
@@ -21,7 +21,7 @@ const TopNav = () => {
   );
 };
 
-export default TopNav;
+export default GeneralData;
 
 const styles = StyleSheet.create({
     container: {
